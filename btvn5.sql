@@ -1,0 +1,1 @@
+SELECT price,title,price-(SELECT AVG(price) FROM products) AS price_difference FROM products;
